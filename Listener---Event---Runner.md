@@ -1,6 +1,6 @@
-Listener - Event - Runner is a design pattern that is similar to listener - subscriber pattern. A listener can invoke a runner on finding a specific event.
+##  Listener - Event - Runner ## is a design pattern that is similar to listener - subscriber pattern. A listener can invoke a runner on finding a specific event.
 
-Functionalities like crawling, parsing, reducing that can run as a background job are ideal for this pattern. 
+Functionalities like **crawling, parsing, reducing** that can run as a background job are ideal for this pattern. 
 
 When a search term or request is received, i.e. the event, an open search request is created, which when found out by a listener, shall scheduler a crawl runner - this shall procure data from various sources and hydrate the data source.
 
