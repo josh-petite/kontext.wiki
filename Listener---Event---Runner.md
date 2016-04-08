@@ -1,4 +1,4 @@
-**Listener - Event - Runner** is a design pattern that is similar to listener - subscriber pattern. A listener can invoke a runner on finding a specific event.
+**Listener - Event - Runner** is a design pattern that is similar to listener - subscriber pattern. A listener can invoke a runner on receiving a specific event.
 
 Functionalities like **crawling, parsing, reducing** that can run as a background job are ideal for this pattern. 
 
