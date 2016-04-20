@@ -5,47 +5,84 @@ Freeform search allows users to prepare sophisticated search criteria based on d
 Output from console
 
 Freeform; POS : JJ; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 allows; POS : VBZ; Named entity tag : O
+
 users; POS : NNS; Named entity tag : O
+
 to; POS : TO; Named entity tag : O
+
 prepare; POS : VB; Named entity tag : O
+
 sophisticated; POS : JJ; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 criteria; POS : NNS; Named entity tag : O
+
 based; POS : VBN; Named entity tag : O
+
 on; POS : IN; Named entity tag : O
+
 dtSearch; POS : NN; Named entity tag : O
+
 syntax; POS : NN; Named entity tag : O
+
 offline; POS : NN; Named entity tag : O
+
 or; POS : CC; Named entity tag : O
+
 online; POS : NN; Named entity tag : O
+
 ,; POS : ,; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 then; POS : RB; Named entity tag : O
+
 save; POS : VB; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 criteria; POS : NNS; Named entity tag : O
+
 by; POS : IN; Named entity tag : O
+
 running; POS : VBG; Named entity tag : O
+
 a; POS : DT; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 on; POS : IN; Named entity tag : O
+
 ingested; POS : VBN; Named entity tag : O
+
 case; POS : NN; Named entity tag : O
+
 data; POS : NNS; Named entity tag : O
+
 -LRB-; POS : -LRB-; Named entity tag : O
+
 legal; POS : JJ; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 -RRB-; POS : -RRB-; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [allows/VBZ
   nsubj>[search/NN amod>Freeform/JJ]
   dobj>users/NNS
   xcomp>[prepare/VB
          mark>to/TO
+
          dobj>[criteria/NNS amod>sophisticated/JJ compound>search/NN]
          advcl:based_on>[offline/NN
                          case>[based/VBN mwe>on/IN]
@@ -73,31 +110,52 @@ search; POS : NN; Named entity tag : O
   xcomp>
   punct>./.]
 Searches; POS : NNS; Named entity tag : O
+
 can; POS : MD; Named entity tag : O
+
 continue; POS : VB; Named entity tag : O
+
 to; POS : TO; Named entity tag : O
+
 be; POS : VB; Named entity tag : O
+
 refined; POS : VBN; Named entity tag : O
+
 online; POS : JJ; Named entity tag : O
+
 based; POS : VBN; Named entity tag : O
+
 on; POS : IN; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 results; POS : VBZ; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 can; POS : MD; Named entity tag : O
+
 also; POS : RB; Named entity tag : O
+
 be; POS : VB; Named entity tag : O
+
 rerun; POS : VBN; Named entity tag : O
+
 for; POS : IN; Named entity tag : O
+
 verification; POS : NN; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [continue/VB
   nsubj>Searches/NNS
   aux>can/MD
   xcomp>[refined/VBN
          mark>to/TO
+
          auxpass>be/VB
          ccomp>[results/VBZ
                 nsubj>[online/JJ
@@ -114,24 +172,43 @@ verification; POS : NN; Named entity tag : O
          ccomp>]
   punct>./.]
 Freeform; POS : JJ; Named entity tag : O
+
 searches; POS : NNS; Named entity tag : O
+
 are; POS : VBP; Named entity tag : O
+
 performed; POS : VBN; Named entity tag : O
+
 at; POS : IN; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 case; POS : NN; Named entity tag : O
+
 level; POS : NN; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 on; POS : IN; Named entity tag : O
+
 data; POS : NNS; Named entity tag : O
+
 that; POS : WDT; Named entity tag : O
+
 has; POS : VBZ; Named entity tag : O
+
 been; POS : VBN; Named entity tag : O
+
 ingested; POS : VBN; Named entity tag : O
+
 into; POS : IN; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 case; POS : NN; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [performed/VBN
   nsubjpass>[searches/NNS amod>Freeform/JJ]
@@ -149,12 +226,19 @@ case; POS : NN; Named entity tag : O
   cc>and/CC
   punct>./.]
 Freeform; POS : JJ; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 is; POS : VBZ; Named entity tag : O
+
 flexible; POS : JJ; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 powerful; POS : JJ; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [flexible/JJ
   nsubj>[search/NN amod>Freeform/JJ]
@@ -163,30 +247,50 @@ powerful; POS : JJ; Named entity tag : O
   conj:and>[powerful/JJ nsubj>search/NN]
   punct>./.]
 It; POS : PRP; Named entity tag : O
+
 uses; POS : VBZ; Named entity tag : O
+
 advanced; POS : JJ; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 features; POS : NNS; Named entity tag : O
+
 to; POS : TO; Named entity tag : O
+
 specify; POS : VB; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 order; POS : NN; Named entity tag : O
+
 of; POS : IN; Named entity tag : O
+
 precedence; POS : NN; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 can; POS : MD; Named entity tag : O
+
 contain; POS : VB; Named entity tag : O
+
 hundreds; POS : NNS; Named entity tag : O
+
 of; POS : IN; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 terms; POS : NNS; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [uses/VBZ
   nsubj>It/PRP
   dobj>[features/NNS amod>advanced/JJ compound>search/NN]
   advcl>[specify/VB
          mark>to/TO
+
          dobj>[order/NN det>the/DT nmod:of>[precedence/NN case>of/IN]]]
   cc>and/CC
   conj:and>[contain/VB
@@ -197,23 +301,40 @@ terms; POS : NNS; Named entity tag : O
   punct>./.]
 One; POS : CD; Named entity tag : NUMBER
 advantage; POS : NN; Named entity tag : O
+
 of; POS : IN; Named entity tag : O
+
 Freeform; POS : NNP; Named entity tag : MISC
 search; POS : NN; Named entity tag : O
+
 is; POS : VBZ; Named entity tag : O
+
 that; POS : IN; Named entity tag : O
+
 its; POS : PRP$; Named entity tag : O
+
 syntax; POS : NN; Named entity tag : O
+
 is; POS : VBZ; Named entity tag : O
+
 similar; POS : JJ; Named entity tag : O
+
 to; POS : TO; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 syntax; POS : NN; Named entity tag : O
+
 used; POS : VBN; Named entity tag : O
+
 for; POS : IN; Named entity tag : O
+
 full-text; POS : JJ; Named entity tag : O
+
 searching; POS : VBG; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [is/VBZ
   nsubj>[advantage/NN
@@ -225,51 +346,93 @@ searching; POS : VBG; Named entity tag : O
          cop>is/VBZ
          nmod:to>[syntax/NN
                   case>to/TO
+
                   det>the/DT
                   acl>[used/VBN
                        nmod:for>[full-text/JJ case>for/IN acl>searching/VBG]]]]
   punct>./.]
 This; POS : DT; Named entity tag : O
+
 is; POS : VBZ; Named entity tag : O
+
 helpful; POS : JJ; Named entity tag : O
+
 because; POS : IN; Named entity tag : O
+
 you; POS : PRP; Named entity tag : O
+
 can; POS : MD; Named entity tag : O
+
 take; POS : VB; Named entity tag : O
+
 complex; POS : NN; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 extensive; POS : JJ; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 queries; POS : NNS; Named entity tag : O
+
 from; POS : IN; Named entity tag : O
+
 opposing; POS : VBG; Named entity tag : O
+
 counsel; POS : NN; Named entity tag : O
+
 ,; POS : ,; Named entity tag : O
+
 in-house; POS : JJ; Named entity tag : O
+
 litigation; POS : NN; Named entity tag : O
+
 support; POS : NN; Named entity tag : O
+
 departments; POS : NNS; Named entity tag : O
+
 or; POS : CC; Named entity tag : O
+
 other; POS : JJ; Named entity tag : O
+
 third-party; POS : JJ; Named entity tag : O
+
 tools; POS : NNS; Named entity tag : O
+
 -LRB-; POS : -LRB-; Named entity tag : O
+
 which; POS : WDT; Named entity tag : O
+
 conform; POS : VBP; Named entity tag : O
+
 to; POS : TO; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 syntax; POS : NN; Named entity tag : O
+
 -RRB-; POS : -RRB-; Named entity tag : O
+
 and; POS : CC; Named entity tag : O
+
 then; POS : RB; Named entity tag : O
+
 run; POS : VB; Named entity tag : O
+
 the; POS : DT; Named entity tag : O
+
 queries; POS : NNS; Named entity tag : O
+
 directly; POS : RB; Named entity tag : O
+
 in; POS : IN; Named entity tag : O
+
 Freeform; POS : NNP; Named entity tag : O
+
 search; POS : NN; Named entity tag : O
+
 .; POS : .; Named entity tag : O
+
 (ROOT (S) )
 [helpful/JJ
   nsubj>This/DT
