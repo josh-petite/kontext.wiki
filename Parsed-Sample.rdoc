@@ -4,42 +4,42 @@ Freeform search allows users to prepare sophisticated search criteria based on d
 
 Output from console
 
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : Freeform; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : allows; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : users; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : to; POS : TO; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : prepare; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : sophisticated; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : criteria; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : based; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : on; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : dtSearch; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : syntax; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : offline; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : or; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : online; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : ,; POS : ,; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : then; POS : RB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : save; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : criteria; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : by; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : running; POS : VBG; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : a; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : on; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : ingested; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : case; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : data; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : -LRB-; POS : -LRB-; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : legal; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : -RRB-; POS : -RRB-; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+Freeform; POS : JJ; Named entity tag : O
+search; POS : NN; Named entity tag : O
+allows; POS : VBZ; Named entity tag : O
+users; POS : NNS; Named entity tag : O
+to; POS : TO; Named entity tag : O
+prepare; POS : VB; Named entity tag : O
+sophisticated; POS : JJ; Named entity tag : O
+search; POS : NN; Named entity tag : O
+criteria; POS : NNS; Named entity tag : O
+based; POS : VBN; Named entity tag : O
+on; POS : IN; Named entity tag : O
+dtSearch; POS : NN; Named entity tag : O
+syntax; POS : NN; Named entity tag : O
+offline; POS : NN; Named entity tag : O
+or; POS : CC; Named entity tag : O
+online; POS : NN; Named entity tag : O
+,; POS : ,; Named entity tag : O
+and; POS : CC; Named entity tag : O
+then; POS : RB; Named entity tag : O
+save; POS : VB; Named entity tag : O
+the; POS : DT; Named entity tag : O
+search; POS : NN; Named entity tag : O
+criteria; POS : NNS; Named entity tag : O
+by; POS : IN; Named entity tag : O
+running; POS : VBG; Named entity tag : O
+a; POS : DT; Named entity tag : O
+search; POS : NN; Named entity tag : O
+on; POS : IN; Named entity tag : O
+ingested; POS : VBN; Named entity tag : O
+case; POS : NN; Named entity tag : O
+data; POS : NNS; Named entity tag : O
+-LRB-; POS : -LRB-; Named entity tag : O
+legal; POS : JJ; Named entity tag : O
+search; POS : NN; Named entity tag : O
+-RRB-; POS : -RRB-; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [allows/VBZ
   nsubj>[search/NN amod>Freeform/JJ]
@@ -72,26 +72,26 @@ Output from console
                                               punct>-RRB-/-RRB-]]]]]]
   xcomp>
   punct>./.]
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : Searches; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : can; POS : MD; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : continue; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : to; POS : TO; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : be; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : refined; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : online; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : based; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : on; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : results; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : can; POS : MD; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : also; POS : RB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : be; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : rerun; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : for; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : verification; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+Searches; POS : NNS; Named entity tag : O
+can; POS : MD; Named entity tag : O
+continue; POS : VB; Named entity tag : O
+to; POS : TO; Named entity tag : O
+be; POS : VB; Named entity tag : O
+refined; POS : VBN; Named entity tag : O
+online; POS : JJ; Named entity tag : O
+based; POS : VBN; Named entity tag : O
+on; POS : IN; Named entity tag : O
+the; POS : DT; Named entity tag : O
+search; POS : NN; Named entity tag : O
+results; POS : VBZ; Named entity tag : O
+and; POS : CC; Named entity tag : O
+can; POS : MD; Named entity tag : O
+also; POS : RB; Named entity tag : O
+be; POS : VB; Named entity tag : O
+rerun; POS : VBN; Named entity tag : O
+for; POS : IN; Named entity tag : O
+verification; POS : NN; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [continue/VB
   nsubj>Searches/NNS
@@ -113,25 +113,25 @@ Output from console
                           nmod:for>[verification/NN case>for/IN]]]
          ccomp>]
   punct>./.]
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : Freeform; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : searches; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : are; POS : VBP; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : performed; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : at; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : case; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : level; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : on; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : data; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : that; POS : WDT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : has; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : been; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : ingested; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : into; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : case; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+Freeform; POS : JJ; Named entity tag : O
+searches; POS : NNS; Named entity tag : O
+are; POS : VBP; Named entity tag : O
+performed; POS : VBN; Named entity tag : O
+at; POS : IN; Named entity tag : O
+the; POS : DT; Named entity tag : O
+case; POS : NN; Named entity tag : O
+level; POS : NN; Named entity tag : O
+and; POS : CC; Named entity tag : O
+on; POS : IN; Named entity tag : O
+data; POS : NNS; Named entity tag : O
+that; POS : WDT; Named entity tag : O
+has; POS : VBZ; Named entity tag : O
+been; POS : VBN; Named entity tag : O
+ingested; POS : VBN; Named entity tag : O
+into; POS : IN; Named entity tag : O
+the; POS : DT; Named entity tag : O
+case; POS : NN; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [performed/VBN
   nsubjpass>[searches/NNS amod>Freeform/JJ]
@@ -148,13 +148,13 @@ Output from console
   nmod:at>[level/NN case>at/IN det>the/DT compound>case/NN]
   cc>and/CC
   punct>./.]
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : Freeform; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : is; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : flexible; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : powerful; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+Freeform; POS : JJ; Named entity tag : O
+search; POS : NN; Named entity tag : O
+is; POS : VBZ; Named entity tag : O
+flexible; POS : JJ; Named entity tag : O
+and; POS : CC; Named entity tag : O
+powerful; POS : JJ; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [flexible/JJ
   nsubj>[search/NN amod>Freeform/JJ]
@@ -162,25 +162,25 @@ Output from console
   cc>and/CC
   conj:and>[powerful/JJ nsubj>search/NN]
   punct>./.]
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : It; POS : PRP; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : uses; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : advanced; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : features; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : to; POS : TO; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : specify; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : order; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : of; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : precedence; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : can; POS : MD; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : contain; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : hundreds; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : of; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : terms; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+It; POS : PRP; Named entity tag : O
+uses; POS : VBZ; Named entity tag : O
+advanced; POS : JJ; Named entity tag : O
+search; POS : NN; Named entity tag : O
+features; POS : NNS; Named entity tag : O
+to; POS : TO; Named entity tag : O
+specify; POS : VB; Named entity tag : O
+the; POS : DT; Named entity tag : O
+order; POS : NN; Named entity tag : O
+of; POS : IN; Named entity tag : O
+precedence; POS : NN; Named entity tag : O
+and; POS : CC; Named entity tag : O
+can; POS : MD; Named entity tag : O
+contain; POS : VB; Named entity tag : O
+hundreds; POS : NNS; Named entity tag : O
+of; POS : IN; Named entity tag : O
+search; POS : NN; Named entity tag : O
+terms; POS : NNS; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [uses/VBZ
   nsubj>It/PRP
@@ -195,25 +195,25 @@ Output from console
             dobj>[hundreds/NNS
                   nmod:of>[terms/NNS case>of/IN compound>search/NN]]]
   punct>./.]
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : One; POS : CD; Named entity tag : NUMBER
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : advantage; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : of; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : Freeform; POS : NNP; Named entity tag : MISC
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : is; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : that; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : its; POS : PRP$; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : syntax; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : is; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : similar; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : to; POS : TO; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : syntax; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : used; POS : VBN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : for; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : full-text; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : searching; POS : VBG; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+One; POS : CD; Named entity tag : NUMBER
+advantage; POS : NN; Named entity tag : O
+of; POS : IN; Named entity tag : O
+Freeform; POS : NNP; Named entity tag : MISC
+search; POS : NN; Named entity tag : O
+is; POS : VBZ; Named entity tag : O
+that; POS : IN; Named entity tag : O
+its; POS : PRP$; Named entity tag : O
+syntax; POS : NN; Named entity tag : O
+is; POS : VBZ; Named entity tag : O
+similar; POS : JJ; Named entity tag : O
+to; POS : TO; Named entity tag : O
+the; POS : DT; Named entity tag : O
+syntax; POS : NN; Named entity tag : O
+used; POS : VBN; Named entity tag : O
+for; POS : IN; Named entity tag : O
+full-text; POS : JJ; Named entity tag : O
+searching; POS : VBG; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [is/VBZ
   nsubj>[advantage/NN
@@ -229,47 +229,47 @@ Output from console
                   acl>[used/VBN
                        nmod:for>[full-text/JJ case>for/IN acl>searching/VBG]]]]
   punct>./.]
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : This; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : is; POS : VBZ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : helpful; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : because; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : you; POS : PRP; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : can; POS : MD; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : take; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : complex; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : extensive; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : queries; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : from; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : opposing; POS : VBG; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : counsel; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : ,; POS : ,; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : in-house; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : litigation; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : support; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : departments; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : or; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : other; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : third-party; POS : JJ; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : tools; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : -LRB-; POS : -LRB-; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : which; POS : WDT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : conform; POS : VBP; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : to; POS : TO; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : syntax; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : -RRB-; POS : -RRB-; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : and; POS : CC; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : then; POS : RB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : run; POS : VB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : the; POS : DT; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : queries; POS : NNS; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : directly; POS : RB; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : in; POS : IN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : Freeform; POS : NNP; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : search; POS : NN; Named entity tag : O
-2016-04-19 21:48:50 [main] DEBUG o.kontext.parser.ContentParseAction - Word : .; POS : .; Named entity tag : O
+This; POS : DT; Named entity tag : O
+is; POS : VBZ; Named entity tag : O
+helpful; POS : JJ; Named entity tag : O
+because; POS : IN; Named entity tag : O
+you; POS : PRP; Named entity tag : O
+can; POS : MD; Named entity tag : O
+take; POS : VB; Named entity tag : O
+complex; POS : NN; Named entity tag : O
+and; POS : CC; Named entity tag : O
+extensive; POS : JJ; Named entity tag : O
+search; POS : NN; Named entity tag : O
+queries; POS : NNS; Named entity tag : O
+from; POS : IN; Named entity tag : O
+opposing; POS : VBG; Named entity tag : O
+counsel; POS : NN; Named entity tag : O
+,; POS : ,; Named entity tag : O
+in-house; POS : JJ; Named entity tag : O
+litigation; POS : NN; Named entity tag : O
+support; POS : NN; Named entity tag : O
+departments; POS : NNS; Named entity tag : O
+or; POS : CC; Named entity tag : O
+other; POS : JJ; Named entity tag : O
+third-party; POS : JJ; Named entity tag : O
+tools; POS : NNS; Named entity tag : O
+-LRB-; POS : -LRB-; Named entity tag : O
+which; POS : WDT; Named entity tag : O
+conform; POS : VBP; Named entity tag : O
+to; POS : TO; Named entity tag : O
+the; POS : DT; Named entity tag : O
+syntax; POS : NN; Named entity tag : O
+-RRB-; POS : -RRB-; Named entity tag : O
+and; POS : CC; Named entity tag : O
+then; POS : RB; Named entity tag : O
+run; POS : VB; Named entity tag : O
+the; POS : DT; Named entity tag : O
+queries; POS : NNS; Named entity tag : O
+directly; POS : RB; Named entity tag : O
+in; POS : IN; Named entity tag : O
+Freeform; POS : NNP; Named entity tag : O
+search; POS : NN; Named entity tag : O
+.; POS : .; Named entity tag : O
 (ROOT (S) )
 [helpful/JJ
   nsubj>This/DT
