@@ -108,8 +108,8 @@ search; POS : NN; Named entity tag : O
                                               amod>legal/JJ
                                               punct>-RRB-/-RRB-]]]]]]
   xcomp>
-  punct>./.
-]
+  punct>./.]
+
 Searches; POS : NNS; Named entity tag : O
 
 can; POS : MD; Named entity tag : O
