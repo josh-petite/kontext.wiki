@@ -1,4 +1,4 @@
-Wiki crawler has two components 
+Wiki crawler has three components 
 
 1. Search wikipedia using keywords - returns titles.
 
@@ -16,3 +16,7 @@ Information on people - ["Barack Hussein Obama II (US /b\u0259\u02c8r\u0251\u02d
 Relevant URLs - 
 
 ["https://en.wikipedia.org/wiki/Barack_Obama","https://en.wikipedia.org/wiki/BarackObama.com","https://en.wikipedia.org/wiki/Barack_Obama_citizenship_conspiracy_theories","https://en.wikipedia.org/wiki/Barack_Obama_Supreme_Court_candidates","https://en.wikipedia.org/wiki/Barack_Obama_presidential_campaign,_2008","https://en.wikipedia.org/wiki/Barack_Obama_%22Hope%22_poster","https://en.wikipedia.org/wiki/Barack_Obama_presidential_primary_campaign,_2008","https://en.wikipedia.org/wiki/Barack_Obama_speech_to_joint_session_of_Congress,_September_2009","https://en.wikipedia.org/wiki/Barack_Obama_Sr.","https://en.wikipedia.org/wiki/Barack_Obama_presidential_campaign,_2012"]
+
+3. Plain text extraction
+
+Given the marked up wiki with content, the plain content should be extracted and that shall be taken care of by the third component.
